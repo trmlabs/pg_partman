@@ -5,7 +5,7 @@ on:
 jobs:
   release:
     name: Release on PGXN
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-hardened-latest-m
     container: pgxn/pgxn-tools
     env:
       PGXN_USERNAME: ${{ secrets.PGXN_USERNAME }}
